@@ -7,6 +7,8 @@ from parameterized import parameterized
 import requests
 
 
+import utils.transport
+import utils.session
 class TestAccessNestedMap(unittest.TestCase):
     """class to test the cases"""
     @parameterized.expand([
